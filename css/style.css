@@ -1,9 +1,9 @@
 /* Cores iniciais. A equipe pode trocar estes valores depois. */
 :root {
-  --cor-principal: #245b45;
-  --cor-fundo: #f4f7f4;
+  --cor-principal: #ff0000;
+  --cor-fundo: #ff0000;
   --cor-texto: #222222;
-  --cor-borda: #d7dfd8;
+  --cor-borda: #eb0be3;
 }
  
 /* Todos os elementos respeitam o tamanho definido. */
